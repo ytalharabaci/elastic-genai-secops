@@ -1,6 +1,6 @@
 name: GitHub Pages
 
-# Publishes the landing page in website/ to https://yusufarbc.github.io/elastic-genai-secops/.
+# Publishes the landing page in website/ to https://ytalharabaci.github.io/elastic-genai-secops/.
 # Independent of the CI/CD · DevSecOps pipeline: no shared jobs, no needs, no required status check.
 # It runs only when website/ (or this file) changes on production, or by hand.
 
@@ -36,7 +36,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: website/
       - id: deployment

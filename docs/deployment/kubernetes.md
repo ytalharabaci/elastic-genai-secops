@@ -91,7 +91,7 @@ for img in esm/bff:dev docker.elastic.co/elasticsearch/elasticsearch:8.13.4; do 
 done
 ```
 
-**onprem** pulls `ghcr.io/yusufarbc/elastic-genai-secops/<service>:latest` (published by CI from
+**onprem** pulls `ghcr.io/ytalharabaci/elastic-genai-secops/<service>:latest` (published by CI from
 `production`). Set your StorageClass with the commented patch in `overlays/onprem/kustomization.yaml`.
 For snapshots to S3-compatible storage, enable `components/snapshots-s3` there
 ([snapshots](../components/elasticsearch.md#snapshots)).
