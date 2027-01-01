@@ -12,7 +12,7 @@ correlated into incidents, personal data is masked, and an LLM suggests a triage
 analyst reviews. The LLM never acts on its own.
 
 > **Status:** early release, latest version
-> [v1.0.0](https://github.com/ytalharabaci/elastic-genai-secops/releases/tag/v1.0.0). The SIEM, the AI
+> [v1.0.1](https://github.com/ytalharabaci/elastic-genai-secops/releases/tag/v1.0.1). The SIEM, the AI
 > triage pipeline, the MCP server and the outbound integrations run end to end; see
 > [ROADMAP.md](ROADMAP.md) for what is verified, known limitations and planned features. The project
 > consolidates three earlier projects (an Ubuntu ELK installer, an MCP-based GenAI SOC prototype and an
