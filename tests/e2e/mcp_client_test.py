@@ -2,7 +2,7 @@
 
 Run inside the compose network after pipeline_test.py has created at least one case:
     docker run --rm --network esm-siem_default -v "$PWD:/src" -w /src \
-      -e MCP_URL=http://mcp-server:8090/mcp -e ANALYST_TOKEN=... python:3.14-slim \
+      -e MCP_URL=http://mcp-server:8090/mcp -e ANALYST_TOKEN=... python:3.15-slim \
       sh -c "pip install -q 'mcp>=2.3,<3' && python tests/e2e/mcp_client_test.py"
 """
 

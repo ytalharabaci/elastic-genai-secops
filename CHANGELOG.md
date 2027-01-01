@@ -3,10 +3,26 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Security
+
+- `github.com/klauspost/compress` 1.20.2 (CVE-2026-116591, denial of service via crafted zstd input).
+- pip is removed from the Python service images: it is not used at runtime and vendors
+  `setuptools` 70.3.0 (CVE-2025-47273), which failed the weekly image scan.
+
+### Fixed
+
+- Kubernetes: the platform images are pulled from `ghcr.io/ytalharabaci/...`. GHCR does not redirect
+  after the repository owner was renamed, so the old path could not be pulled. Links, clone
+  instructions, the README badge and the landing page use the new owner too.
+
+### Changed
+
+- Python services build on `python:3.15-slim` and CI tests on 3.15.
+- Updated nats.go 1.55.0, the minimum versions of the Python dependencies and the GitHub Actions.
+
 ## [1.0.0] - 2026-10-17
-
-Last version. The repository is archived after this release.
-
 
 First consolidated version of three earlier projects (an Ubuntu ELK installer, an MCP-based GenAI
 SOC prototype and an AI-SOC platform).

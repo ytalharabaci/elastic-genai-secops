@@ -24,15 +24,15 @@ generatorOptions:
 
 # Use images built by `docker compose -f siem.yml -f platform.yml build` and loaded into the cluster
 images:
-  - { name: ghcr.io/yusufarbc/elastic-genai-secops/detection-service, newName: esm/detection-service, newTag: dev }
-  - { name: ghcr.io/yusufarbc/elastic-genai-secops/alert-gateway, newName: esm/alert-gateway, newTag: dev }
-  - { name: ghcr.io/yusufarbc/elastic-genai-secops/enrichment-service, newName: esm/enrichment-service, newTag: dev }
-  - { name: ghcr.io/yusufarbc/elastic-genai-secops/masking-service, newName: esm/masking-service, newTag: dev }
-  - { name: ghcr.io/yusufarbc/elastic-genai-secops/llm-orchestrator, newName: esm/llm-orchestrator, newTag: dev }
-  - { name: ghcr.io/yusufarbc/elastic-genai-secops/case-service, newName: esm/case-service, newTag: dev }
-  - { name: ghcr.io/yusufarbc/elastic-genai-secops/bff, newName: esm/bff, newTag: dev }
-  - { name: ghcr.io/yusufarbc/elastic-genai-secops/mcp-server, newName: esm/mcp-server, newTag: dev }
-  - { name: ghcr.io/yusufarbc/elastic-genai-secops/outbound-service, newName: esm/outbound-service, newTag: dev }
+  - { name: ghcr.io/ytalharabaci/elastic-genai-secops/detection-service, newName: esm/detection-service, newTag: dev }
+  - { name: ghcr.io/ytalharabaci/elastic-genai-secops/alert-gateway, newName: esm/alert-gateway, newTag: dev }
+  - { name: ghcr.io/ytalharabaci/elastic-genai-secops/enrichment-service, newName: esm/enrichment-service, newTag: dev }
+  - { name: ghcr.io/ytalharabaci/elastic-genai-secops/masking-service, newName: esm/masking-service, newTag: dev }
+  - { name: ghcr.io/ytalharabaci/elastic-genai-secops/llm-orchestrator, newName: esm/llm-orchestrator, newTag: dev }
+  - { name: ghcr.io/ytalharabaci/elastic-genai-secops/case-service, newName: esm/case-service, newTag: dev }
+  - { name: ghcr.io/ytalharabaci/elastic-genai-secops/bff, newName: esm/bff, newTag: dev }
+  - { name: ghcr.io/ytalharabaci/elastic-genai-secops/mcp-server, newName: esm/mcp-server, newTag: dev }
+  - { name: ghcr.io/ytalharabaci/elastic-genai-secops/outbound-service, newName: esm/outbound-service, newTag: dev }
 
 patches:
   # No load balancer in a lab cluster: reach Logstash with kubectl port-forward

@@ -1,7 +1,6 @@
 # Contributing
 
-Thanks for your interest in Elastic GenAI SecOps. The project is archived and no longer accepts
-issues or pull requests; fork it to continue the work. The notes below describe how it was built.
+Thanks for your interest in Elastic GenAI SecOps. Issues and pull requests are welcome.
 
 ## Before you start
 
@@ -12,8 +11,8 @@ issues or pull requests; fork it to continue the work. The notes below describe 
 
 ## Development setup
 
-Requirements: Docker (with Compose), Python 3.12+ (CI and images use 3.14), Go 1.27.
-Without local Go or Python, run the checks in containers (`golang:1.27-alpine`, `python:3.14-slim`)
+Requirements: Docker (with Compose), Python 3.12+ (CI and images use 3.15), Go 1.27.
+Without local Go or Python, run the checks in containers (`golang:1.27-alpine`, `python:3.15-slim`)
 as CI does.
 
 ```bash

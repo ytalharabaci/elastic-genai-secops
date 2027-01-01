@@ -1,22 +1,22 @@
 # Elastic GenAI SecOps
 
-[![CI/CD](https://github.com/yusufarbc/elastic-genai-secops/actions/workflows/pipeline.yml/badge.svg?branch=production)](https://github.com/yusufarbc/elastic-genai-secops/actions/workflows/pipeline.yml)
+[![CI/CD](https://github.com/ytalharabaci/elastic-genai-secops/actions/workflows/pipeline.yml/badge.svg?branch=production)](https://github.com/ytalharabaci/elastic-genai-secops/actions/workflows/pipeline.yml)
 ![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
 ![Elastic Stack](https://img.shields.io/badge/Elastic%20Stack-8.13-005571?logo=elasticsearch)
 ![Go](https://img.shields.io/badge/Go-1.27-00ADD8?logo=go)
-![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python)
+![Python](https://img.shields.io/badge/Python-3.15-3776AB?logo=python)
 
 An open, AI-assisted Security Operations platform built on the **Basic-licensed Elastic Stack**.
 Logs are collected and parsed with Logstash and Beats, Elastic detection rules raise alerts, alerts are
 correlated into incidents, personal data is masked, and an LLM suggests a triage decision that an
 analyst reviews. The LLM never acts on its own.
 
-> **Status:** archived, no longer maintained. The repository is read-only; issues, pull requests
-> and security fixes are no longer accepted. The last version is
-> [v1.0.0](https://github.com/yusufarbc/elastic-genai-secops/releases/tag/v1.0.0): the SIEM, the AI
-> triage pipeline, the MCP server and the outbound integrations run end to end. [ROADMAP.md](ROADMAP.md)
-> lists what was verified, the known limitations and the features that were planned but not built. The project consolidates three earlier projects (an Ubuntu ELK installer,
-> an MCP-based GenAI SOC prototype and an AI-SOC platform).
+> **Status:** early release, latest version
+> [v1.0.0](https://github.com/ytalharabaci/elastic-genai-secops/releases/tag/v1.0.0). The SIEM, the AI
+> triage pipeline, the MCP server and the outbound integrations run end to end; see
+> [ROADMAP.md](ROADMAP.md) for what is verified, known limitations and planned features. The project
+> consolidates three earlier projects (an Ubuntu ELK installer, an MCP-based GenAI SOC prototype and an
+> AI-SOC platform).
 
 ## Architecture
 
@@ -104,7 +104,7 @@ Choose **what** to install (profile) independently of **where** it runs (target)
 **SIEM with Docker Compose** (Elasticsearch, Kibana, Logstash, detection rules; needs ~4 GB RAM for Docker):
 
 ```bash
-git clone https://github.com/yusufarbc/elastic-genai-secops.git
+git clone https://github.com/ytalharabaci/elastic-genai-secops.git
 cd elastic-genai-secops/deploy/compose
 ./init-env.sh                      # Windows: .\init-env.ps1  (creates .env with random passwords)
 docker compose -f siem.yml up -d
