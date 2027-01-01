@@ -45,31 +45,31 @@ configMapGenerator:
 
 images:
   - name: esm/detection-service
-    newName: ghcr.io/yusufarbc/elastic-genai-secops/detection-service
+    newName: ghcr.io/ytalharabaci/elastic-genai-secops/detection-service
     newTag: latest
   - name: esm/alert-gateway
-    newName: ghcr.io/yusufarbc/elastic-genai-secops/alert-gateway
+    newName: ghcr.io/ytalharabaci/elastic-genai-secops/alert-gateway
     newTag: latest
   - name: esm/enrichment-service
-    newName: ghcr.io/yusufarbc/elastic-genai-secops/enrichment-service
+    newName: ghcr.io/ytalharabaci/elastic-genai-secops/enrichment-service
     newTag: latest
   - name: esm/masking-service
-    newName: ghcr.io/yusufarbc/elastic-genai-secops/masking-service
+    newName: ghcr.io/ytalharabaci/elastic-genai-secops/masking-service
     newTag: latest
   - name: esm/llm-orchestrator
-    newName: ghcr.io/yusufarbc/elastic-genai-secops/llm-orchestrator
+    newName: ghcr.io/ytalharabaci/elastic-genai-secops/llm-orchestrator
     newTag: latest
   - name: esm/case-service
-    newName: ghcr.io/yusufarbc/elastic-genai-secops/case-service
+    newName: ghcr.io/ytalharabaci/elastic-genai-secops/case-service
     newTag: latest
   - name: esm/bff
-    newName: ghcr.io/yusufarbc/elastic-genai-secops/bff
+    newName: ghcr.io/ytalharabaci/elastic-genai-secops/bff
     newTag: latest
   - name: esm/mcp-server
-    newName: ghcr.io/yusufarbc/elastic-genai-secops/mcp-server
+    newName: ghcr.io/ytalharabaci/elastic-genai-secops/mcp-server
     newTag: latest
   - name: esm/outbound-service
-    newName: ghcr.io/yusufarbc/elastic-genai-secops/outbound-service
+    newName: ghcr.io/ytalharabaci/elastic-genai-secops/outbound-service
     newTag: latest
 
 # Fixed names: ECK custom resources (Logstash pipelinesRef, podTemplate env) are not rewritten

@@ -20,7 +20,7 @@ pipeline, the ILM policy, templates, roles and detection rules.
 ## Install
 
 ```bash
-git clone https://github.com/yusufarbc/elastic-genai-secops.git
+git clone https://github.com/ytalharabaci/elastic-genai-secops.git
 cd elastic-genai-secops
 sudo ./deploy/baremetal/ubuntu/elk_setup_ubuntu_jammy.sh
 ```
