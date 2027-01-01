@@ -3,7 +3,7 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [1.0.1] - 2027-01-01
 
 ### Security
 
@@ -21,6 +21,8 @@ All notable changes to this project are documented here. The format follows
 
 - Python services build on `python:3.15-slim` and CI tests on 3.15.
 - Updated nats.go 1.55.0, the minimum versions of the Python dependencies and the GitHub Actions.
+- The project is maintained again: the archive notices are removed from the docs, and issues and pull
+  requests are welcome.
 
 ## [1.0.0] - 2026-10-17
 
